@@ -1,0 +1,85 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Basic Body Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    color: #555555;
+    background-color: #FFFFFF;
+}
+
+/* Header */
+.header {
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2F1C6A;
+}
+
+/* Hero Section on Homepage */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #f5f3fe; /* A light purple background */
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #2F1C6A;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 50px;
+    background-color: #673DE6;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #5634b8;
+}
+
+/* Course Grid Section */
+.courses-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.course-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.course-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.course-card-content {
+    padding: 20px;
+}
