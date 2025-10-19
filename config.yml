@@ -1,0 +1,19 @@
+backend:
+  name: git-gateway
+  branch: main # Or master, depending on your GitHub repository's default branch
+
+media_folder: "images" # Tells the CMS where to upload images
+public_folder: "/images"
+
+collections:
+  - name: "courses" # This is a collection of your courses
+    label: "Courses"
+    folder: "_courses" # A NEW folder where course data will be stored
+    create: true
+    slug: "{{slug}}"
+    fields: # These are the fields you can edit for each course
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Price", name: "price", widget: "number" }
+      - { label: "Short Description", name: "description", widget: "text" }
+      - { label: "Course Image", name: "image", widget: "image" }
+      - { label: "Full Course Content", name: "body", widget: "markdown" }
